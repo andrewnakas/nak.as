@@ -1,3 +1,6 @@
 # The map was announced both ways; /bozemanboom is canonical.
 /bozemanboommap    /bozemanboom/    301
 /bozemanboommap/*  /bozemanboom/    301
+
+# One address for the blog: /blog (blog.html) is canonical and in the sitemap.
+/blog.html  /blog  301
